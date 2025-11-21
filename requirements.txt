@@ -1,0 +1,11 @@
+yfinance
+pandas
+numpy
+pandas_ta
+requests
+matplotlib
+beautifulsoup4
+lxml
+transformers
+tabulate
+torch
